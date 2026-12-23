@@ -1,0 +1,6 @@
+* text=auto
+*.uasset binary
+*.umap binary
+*.jpg binary
+*.bat text eol=crlf
+*.sh text eol=lf

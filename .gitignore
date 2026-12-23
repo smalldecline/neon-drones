@@ -1,0 +1,26 @@
+# 引擎模板素材:运行 setup.py 从本机的虚幻引擎复制,不进仓库
+/Content/Characters/
+/Content/FirstPerson/
+/Content/Input/
+/Content/LevelPrototyping/
+/Config/DefaultInput.ini
+/Content/HarnessDemo/
+/Content/__External*__/
+
+# 虚幻自动生成
+Binaries/
+Build/
+/Builds/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+.vscode/
+*.sln
+
+# Android 文件服务会把安全令牌写进配置,提交前请检查 Config/DefaultEngine.ini
+__pycache__/
+Harness/out/
+.DS_Store
+Thumbs.db
