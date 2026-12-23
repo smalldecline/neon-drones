@@ -12,6 +12,8 @@
 
 到 [Releases](https://github.com/smalldecline/neon-drones/releases/latest) 下载 Windows 版 zip,**先整个解压**,再双击“启动游戏.bat”。
 
+**双击没反应或被拦截?** 右键“启动游戏.bat”→“以管理员身份运行”。
+
 游戏没有数字签名,Windows 可能弹出安全提示。只从本仓库的 Releases 下载;不放心的话,可以按下面的步骤自己打包。
 
 | 操作 | 按键 |
